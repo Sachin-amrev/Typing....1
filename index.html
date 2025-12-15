@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="bg-gradient"></div>
+    <div class="container">
+        <header>
+            <div class="logo-section">
+                <div class="logo">type<span class="highlight">.flow</span></div>
+                <div class="tagline">build your typing flow</div>
+            </div>
+            <div class="header-controls">
+                <div class="controls-row">
+                    <button class="sound-toggle-btn active" id="sound-toggle" title="Toggle Sound">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                        </svg>
+                    </button>
+                    <div class="timer-options">
+                        <button class="timer-btn active" data-time="60">1 min</button>
+                        <button class="timer-btn" data-time="180">3 min</button>
+                        <button class="timer-btn" data-time="300">5 min</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <span class="label">Time</span>
+                <span class="value" id="time-left">60s</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">WPM</span>
+                <span class="value" id="wpm">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">CPM</span>
+                <span class="value" id="cpm">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">Accuracy</span>
+                <span class="value" id="accuracy">100%</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">Mistakes</span>
+                <span class="value" id="mistakes">0</span>
+            </div>
+        </div>
+
+        <div class="typing-area-wrapper" tabindex="0">
+            <input type="text" class="input-field" tabindex="-1">
+            <div class="typing-text">
+                <!-- Text will be injected here -->
+            </div>
+            <div class="caret"></div>
+        </div>
+
+        <div class="footer-instructions">
+
+        </div>
+    </div>
+
+    <div class="result-modal hidden">
+        <div class="result-content">
+            <h2>Result</h2>
+            <div class="tier-label" id="result-tier">Professional</div>
+            <div class="final-stats">
+                <div class="final-stat">
+                    <p>WPM</p>
+                    <span id="final-wpm">0</span>
+                </div>
+                <div class="final-stat">
+                    <p>Accuracy</p>
+                    <span id="final-accuracy">0%</span>
+                </div>
+                <div class="final-stat">
+                    <p>Mistakes</p>
+                    <span id="final-mistakes">0</span>
+                </div>
+            </div>
+            <div class="actions">
+                <button class="retry-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
